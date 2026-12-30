@@ -1,7 +1,11 @@
 {
   "name": "kurento-module-datachannelexample",
-  "version": "7.3.1-dev",
+  "version": "7.4.0",
   "description": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kurento/kurento.git"
+  },
   "scripts": {
     "prepublish": "grunt"
   },
