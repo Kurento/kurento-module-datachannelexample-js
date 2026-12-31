@@ -1,6 +1,6 @@
 {
   "name": "datachannelexample",
-  "version": "7.4.0",
+  "version": "7.5.0-dev",
   "kurentoVersion": "^7.0.0",
   "imports": [
     {
@@ -27,13 +27,13 @@
       "js": {
         "npmRepository": "https://github.com/Kurento/kurento.git",
         "nodeName": "kurento-module-datachannelexample",
-        "npmVersion": "7.4.0",
+        "npmVersion": "7.5.0",
         "npmDescription": ""
       },
       "java": {
         "mavenGroupId": "org.kurento.module",
         "mavenArtifactId": "datachannelexample",
-        "mavenVersion": "7.4.0",
+        "mavenVersion": "7.5.0-SNAPSHOT",
         "packageName": "org.kurento.module.datachannelexample"
       }
     },
